@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Construction, electrical engineering, solar installation, renewable energy, facility maintenance and power systems services from UNLOCKS ENERGY GROUP.">
+<meta property="og:title" content="Services | UNLOCKS ENERGY GROUP">
+<meta property="og:description" content="Construction, electrical engineering, solar installation, renewable energy, facility maintenance and power systems services from UNLOCKS ENERGY GROUP.">
+<meta name="theme-color" content="#003366">
+<title>Services | UNLOCKS ENERGY GROUP</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+
+.svc-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:2rem}
+.svc-tab{padding:9px 24px;border-radius:50px;border:1.5px solid var(--gray-mid);background:var(--white);color:var(--muted);font-size:14px;cursor:pointer;transition:all var(--t);font-weight:500}
+.svc-tab.active{background:var(--blue);color:#fff;border-color:var(--blue)}
+.svc-tab:hover:not(.active){border-color:var(--blue);color:var(--blue)}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.svc-detail-card{background:var(--white);border:1px solid var(--gray-mid);border-radius:var(--r);padding:2rem;transition:all var(--t);border-top:4px solid transparent}
+.svc-detail-card:hover{box-shadow:var(--shadow-h);transform:translateY(-3px);border-top-color:var(--orange)}
+.svc-detail-card svg{width:40px;height:40px;fill:var(--orange);margin-bottom:1rem}
+.svc-detail-card h3{font-size:16px;font-weight:700;color:var(--blue);margin-bottom:.6rem}
+.svc-detail-card p{font-size:14px;color:var(--muted);line-height:1.7;margin-bottom:1.25rem}
+.svc-detail-card ul{list-style:none}
+.svc-detail-card ul li{font-size:13.5px;color:var(--muted);padding:4px 0;display:flex;align-items:center;gap:8px}
+.svc-detail-card ul li::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--orange);flex-shrink:0}
+.svc-detail-card a{display:inline-flex;align-items:center;gap:6px;color:var(--orange);font-size:13px;font-weight:600;margin-top:1rem}
+
+</style>
+</head>
+<body>
+<!-- ===== SHARED NAV (paste into every page) ===== -->
+<nav id="nav" aria-label="Main navigation">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-mark">
+          <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        </div>
+        UNLOCKS ENERGY GROUP
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="sustainability.html">Sustainability</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="nav-cta">Request a Quote</a>
+      <button class="ham" id="ham" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="mob-menu" id="mobMenu">
+  <button class="mob-close" id="mobClose">&times;</button>
+  <a href="index.html" onclick="closeMob()">Home</a>
+  <a href="about.html" onclick="closeMob()">About</a>
+  <a href="services.html" onclick="closeMob()">Services</a>
+  <a href="projects.html" onclick="closeMob()">Projects</a>
+  <a href="sustainability.html" onclick="closeMob()">Sustainability</a>
+  <a href="careers.html" onclick="closeMob()">Careers</a>
+  <a href="blog.html" onclick="closeMob()">Blog</a>
+  <a href="contact.html" onclick="closeMob()">Contact</a>
+  <a href="contact.html" class="btn btn-primary" onclick="closeMob()">Request a Quote</a>
+</div>
+
+
+<section class="page-hero">
+  <div class="page-hero-pattern"></div>
+  <div class="page-hero-glow"></div>
+  <div class="container page-hero-content">
+    <div class="page-hero-tag">Our Services</div>
+    <h1>Comprehensive solutions across<br><span>construction, electrical & energy</span></h1>
+    <p>From building construction to solar farms, we deliver world-class engineering services across Nigeria.</p>
+    <a href="contact.html" class="btn btn-primary">Request a Quote</a>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>›</span>
+      <span class="current">Services</span>
+    </div>
+  </div>
+</section>
+<section class="sec">
+  <div class="container">
+    <div class="sec-tag" data-aos="fade-up">All services</div>
+    <h2 class="sec-title" data-aos="fade-up" data-aos-delay="50">What we deliver</h2>
+    <p class="sec-sub" data-aos="fade-up" data-aos-delay="100">Select a category below to explore our full range of services.</p>
+    <div class="svc-tabs" data-aos="fade-up" data-aos-delay="150">
+      <button class="svc-tab active" data-cat="construction">Construction</button>
+      <button class="svc-tab" data-cat="electrical">Electrical</button>
+      <button class="svc-tab" data-cat="solar">Solar &amp; Renewable</button>
+      <button class="svc-tab" data-cat="consulting">Consulting &amp; Maintenance</button>
+    </div>
+
+    <div id="cat-construction" class="svc-grid">
+      <div class="svc-detail-card" data-aos="fade-up"><svg viewBox="0 0 24 24"><path d="M12 7V3H2v18h20V7H12z"/></svg><h3>Building Construction</h3><p>Full-cycle commercial and institutional building projects from foundation to finishing, managed by COREN-registered engineers.</p><ul><li>Commercial office buildings</li><li>Institutional facilities</li><li>Multi-storey developments</li><li>Industrial warehouses</li></ul><a href="contact.html">Get a quote →</a></div>
+      <div class="svc-detail-card" data-aos="fade-up" data-aos-delay="80"><svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg><h3>Residential Construction</h3><p>Quality homes and housing estates built to international standards with meticulous attention to every structural and aesthetic detail.</p><ul><li>Single family homes</li><li>Housing estate development</li><li>Bungalows &amp; duplexes</li><li>Luxury residences</li></ul><a href="contact.html">Get a quote →</a></div>
+      <div class="svc-detail-card" data-aos="fade-up" data-aos-delay="160"><svg viewBox="0 0 24 24"><path d="M12 6v3l4-4-4-4v3c-4.42 0-8 3.58-8 8 0 1.57.46 3.03 1.24 4.26L6.7 14.8A5.87 5.87 0 0 1 6 12c0-3.31 2.69-6 6-6zm6.76 1.74L17.3 9.2A5.87 5.87 0 0 1 18 12c0 3.31-2.69 6-6 6v-3l-4 4 4 4v-3c4.42 0 8-3.58 8-8 0-1.57-.46-3.03-1.24-4.26z"/></svg><h3>Renovation &amp; Remodeling</h3><p>Modernisation and retrofit projects that upgrade existing structures while minimising disruption to occupants and operations.</p><ul><li>Office refurbishment</li><li>Structural renovation</li><li>Interior remodeling</li><li>Building upgrades</li></ul><a href="contact.html">Get a quote →</a></div>
+      <div class="svc-detail-card" data-aos="fade-up"><svg viewBox="0 0 24 24"><path d="M1 9l2 2c4.97-4.97 13.03-4.97 18 0l2-2C16.93 2.93 7.08 2.93 1 9zm8 8l3 3 3-3c-1.65-1.66-4.34-1.66-6 0zm-4-4 2 2c2.76-2.76 7.24-2.76 10 0l2-2C15.14 9.14 8.87 9.14 5 13z"/></svg><h3>Infrastructure Development</h3><p>Roads, bridges, culverts, drainage systems, and public utility infrastructure built to last for decades.</p><ul><li>Road construction</li><li>Bridges &amp; culverts</li><li>Drainage systems</li><li>Public utilities</li></ul><a href="contact.html">Get a quote →</a></div>
+      <div class="svc-detail-card" data-aos="fade-up" data-aos-delay="80"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg><h3>Commercial Construction</h3><p>Large-scale commercial complexes, shopping malls, warehouses, and industrial facilities delivered on time and on budget.</p><ul><li>Shopping malls</li><li>Hotel &amp; hospitality</li><li>Mixed-use developments</li><li>Commercial parks</li></ul><a href="contact.html">Get a quote →</a></div>
+    </div>
+
+    <div id="cat-electrical" class="svc-grid" style="display:none">
+      <div class="svc-detail-card" data-aos="fade-up"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg><h3>Electrical Installation</h3><p>Complete LV and HV electrical systems for residential, commercial, and industrial facilities to the highest standards.</p><ul><li>Wiring &amp; cabling</li><li>Switchgear installation</li><li>DB &amp; panel setup</li><li>Earthing systems</li></ul><a href="contact.html">Get a quote →</a></div>
+      <div class="svc-detail-card" data-aos="fade-up" data-aos-delay="80"><svg viewBox="0 0 24 24"><path d="M7 2v11h3v9l7-12h-4l4-8z"/></svg><h3>Industrial Electrical Systems</h3><p>Motor control centres, VSD drives, SCADA integration, and factory automation for manufacturing clients.</p><ul><li>Motor control centres</li><li>Variable speed drives</li><li>SCADA systems</li><li>Factory automation</li></ul><a href="contact.html">Get a quote →</a></div>
+      <div class="svc-detail-card" data-aos="fade-up" data-aos-delay="160"><svg viewBox="0 0 24 24"><path d="M20.38 8.57l-1.23 1.85a8 8 0 0 1-.22 7.58H5.07A8 8 0 0 1 15.58 6.85l1.85-1.23A10 10 0 0 0 3.35 19a2 2 0 0 0 1.72 1h13.85a2 2 0 0 0 1.74-1 10 10 0 0 0-.27-10.44z"/></svg><h3>Power Distribution</h3><p>HV/LV substation design, installation, and commissioning — from 11kV to 33kV systems with metering and protection.</p><ul><li>11kV/33kV substations</li><li>Transformer installation</li><li>Protection systems</li><li>Grid interconnection</li></ul><a href="contact.html">Get a quote →</a></div>
+      <div class="svc-detail-card" data-aos="fade-up"><svg viewBox="0 0 24 24"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></svg><h3>Electrical Maintenance</h3><p>Structured preventive and corrective maintenance to maximise uptime and extend equipment lifespan.</p><ul><li>Preventive maintenance</li><li>Corrective repairs</li><li>Thermographic surveys</li><li>24/7 emergency response</li></ul><a href="contact.html">Get a quote →</a></div>
+      <div class="svc-detail-card" data-aos="fade-up" data-aos-delay="80"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z"/></svg><h3>Electrical Audits</h3><p>Comprehensive energy audits identifying inefficiencies, risk areas, and recommending targeted upgrade plans.</p><ul><li>Load analysis</li><li>Power factor correction</li><li>Safety audit</li><li>Upgrade recommendations</li></ul><a href="contact.html">Get a quote →</a></div>
+      <div class="svc-detail-card" data-aos="fade-up" data-aos-delay="160"><svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg><h3>Smart Building Solutions</h3><p>BMS integration, automated lighting, HVAC optimisation, and building intelligence platforms for modern facilities.</p><ul><li>Building management systems</li><li>Automated lighting</li><li>HVAC integration</li><li>Access control</li></ul><a href="contact.html">Get a quote →</a></div>
+    </div>
+
+    <div id="cat-solar" class="svc-grid" style="display:none">
+      <div class="svc-detail-card" data-aos="fade-up"><svg viewBox="0 0 24 24"><path d="M6.76 4.84l-1.8-1.79-1.41 1.41 1.79 1.79zM4 10.5H1v2h3zM13 .55h-2V3.5h2zM20.45 4.46l-1.41-1.41-1.79 1.79 1.41 1.41zM17.24 19.16l1.79 1.8 1.41-1.41-1.8-1.79zM20 10.5v2h3v-2zM12 5.5c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6z"/></svg><h3>Solar Panel Installation</h3><p>Residential and commercial rooftop solar systems using Tier 1 panels with 25-year performance warranties.</p><ul><li>Rooftop solar systems</li><li>Tier 1 panel brands</li><li>String &amp; micro inverters</li><li>Performance monitoring</li></ul><a href="contact.html">Get a quote →</a></div>
+      <div class="svc-detail-card" data-aos="fade-up" data-aos-delay="80"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg><h3>Solar Farm Development</h3><p>Utility-scale ground-mounted solar plants from 100kW to multi-MW capacity with full grid interconnection.</p><ul><li>Ground-mounted systems</li><li>100kW to multi-MW</li><li>Grid interconnection</li><li>EPC delivery</li></ul><a href="contact.html">Get a quote →</a></div>
+      <div class="svc-detail-card" data-aos="fade-up" data-aos-delay="160"><svg viewBox="0 0 24 24"><path d="M6.76 4.84l-1.8-1.79-1.41 1.41 1.79 1.79zM13 .55h-2V3.5h2zM20.45 4.46l-1.41-1.41-1.79 1.79 1.41 1.41zM12 5.5c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6z"/></svg><h3>Hybrid Solar Systems</h3><p>Solar-diesel and solar-grid hybrid configurations ensuring uninterrupted power regardless of grid conditions.</p><ul><li>Solar-diesel hybrid</li><li>Solar-grid hybrid</li><li>Automatic changeover</li><li>24/7 power supply</li></ul><a href="contact.html">Get a quote →</a></div>
+      <div class="svc-detail-card" data-aos="fade-up"><svg viewBox="0 0 24 24"><path d="M15.67 4H14V2h-4v2H8.33C7.6 4 7 4.6 7 5.33v15.33C7 21.4 7.6 22 8.33 22h7.33c.74 0 1.34-.6 1.34-1.33V5.33C17 4.6 16.4 4 15.67 4z"/></svg><h3>Battery Storage Systems</h3><p>Lithium-ion and LiFePO4 battery energy storage systems providing true energy independence and demand management.</p><ul><li>Lithium-ion batteries</li><li>LiFePO4 systems</li><li>Demand management</li><li>Energy independence</li></ul><a href="contact.html">Get a quote →</a></div>
+      <div class="svc-detail-card" data-aos="fade-up" data-aos-delay="80"><svg viewBox="0 0 24 24"><path d="M1 9l2 2c4.97-4.97 13.03-4.97 18 0l2-2C16.93 2.93 7.08 2.93 1 9zm8 8l3 3 3-3c-1.65-1.66-4.34-1.66-6 0z"/></svg><h3>Off-Grid Solutions</h3><p>Standalone solar power for remote locations, farms, telecom masts, and communities without grid access.</p><ul><li>Remote area power</li><li>Telecom mast power</li><li>Agricultural solar</li><li>Community microgrids</li></ul><a href="contact.html">Get a quote →</a></div>
+      <div class="svc-detail-card" data-aos="fade-up" data-aos-delay="160"><svg viewBox="0 0 24 24"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></svg><h3>Solar Maintenance</h3><p>Panel cleaning, inverter health checks, string testing, and remote monitoring to protect your solar investment.</p><ul><li>Panel cleaning</li><li>Inverter servicing</li><li>String testing</li><li>Remote monitoring</li></ul><a href="contact.html">Get a quote →</a></div>
+    </div>
+
+    <div id="cat-consulting" class="svc-grid" style="display:none">
+      <div class="svc-detail-card" data-aos="fade-up"><svg viewBox="0 0 24 24"><path d="M19.43 12.98c.04-.32.07-.64.07-.98s-.03-.66-.07-.98l2.11-1.65c.19-.15.24-.42.12-.64l-2-3.46c-.12-.22-.39-.3-.61-.22l-2.49 1c-.52-.4-1.08-.73-1.69-.98l-.38-2.65C14.46 2.18 14.25 2 14 2h-4c-.25 0-.46.18-.49.42l-.38 2.65c-.61.25-1.17.59-1.69.98l-2.49-1c-.23-.09-.49 0-.61.22l-2 3.46c-.13.22-.07.49.12.64l2.11 1.65c-.04.32-.07.65-.07.98s.03.66.07.98l-2.11 1.65c-.19.15-.24.42-.12.64l2 3.46c.12.22.39.3.61.22l2.49-1c.52.4 1.08.73 1.69.98l.38 2.65c.03.24.24.42.49.42h4c.25 0 .46-.18.49-.42l.38-2.65c.61-.25 1.17-.59 1.69-.98l2.49 1c.23.09.49 0 .61-.22l2-3.46c.12-.22.07-.49-.12-.64l-2.11-1.65zM12 15.5c-1.93 0-3.5-1.57-3.5-3.5s1.57-3.5 3.5-3.5 3.5 1.57 3.5 3.5-1.57 3.5-3.5 3.5z"/></svg><h3>Energy Consulting</h3><p>Expert advisory on energy efficiency, tariff optimisation, cost reduction, and renewable energy adoption strategy.</p><ul><li>Energy efficiency audits</li><li>Tariff optimisation</li><li>Renewable adoption strategy</li><li>Cost reduction roadmap</li></ul><a href="contact.html">Get a quote →</a></div>
+      <div class="svc-detail-card" data-aos="fade-up" data-aos-delay="80"><svg viewBox="0 0 24 24"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></svg><h3>Facility Maintenance</h3><p>Comprehensive preventive and corrective maintenance contracts for electrical, mechanical, and civil assets.</p><ul><li>Planned preventive maintenance</li><li>Corrective maintenance</li><li>Annual maintenance contracts</li><li>24/7 emergency support</li></ul><a href="contact.html">Get a quote →</a></div>
+      <div class="svc-detail-card" data-aos="fade-up" data-aos-delay="160"><svg viewBox="0 0 24 24"><path d="M20.38 8.57l-1.23 1.85a8 8 0 0 1-.22 7.58H5.07A8 8 0 0 1 15.58 6.85l1.85-1.23A10 10 0 0 0 3.35 19a2 2 0 0 0 1.72 1h13.85a2 2 0 0 0 1.74-1 10 10 0 0 0-.27-10.44z"/></svg><h3>Power Systems Management</h3><p>Turnkey installation and ongoing management of HV/LV power systems, captive power plants, and generation assets.</p><ul><li>Captive power plants</li><li>Generator management</li><li>UPS systems</li><li>Load management</li></ul><a href="contact.html">Get a quote →</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec bg-gray">
+  <div class="container">
+    <div class="sec-tag text-center" style="display:block" data-aos="fade-up">FAQs</div>
+    <h2 class="sec-title text-center" data-aos="fade-up" data-aos-delay="50">Frequently asked questions</h2>
+    <div style="max-width:800px;margin:2rem auto 0">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">How do I know which service I need?<svg class="faq-chevron" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></div>
+        <div class="faq-a"><div class="faq-a-inner">Our team offers a free initial consultation to assess your requirements and recommend the most cost-effective solution. Contact us and we'll guide you.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Do you handle both small and large projects?<svg class="faq-chevron" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></div>
+        <div class="faq-a"><div class="faq-a-inner">Yes — we work on everything from a single residential solar installation to multi-million naira commercial construction contracts. No project is too small or too large.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Can you manage multiple service types in one project?<svg class="faq-chevron" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></div>
+        <div class="faq-a"><div class="faq-a-inner">Absolutely. Many of our clients engage us for combined construction, electrical, and solar work. We coordinate everything under a single project manager for seamless delivery.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What areas of Nigeria do you cover?<svg class="faq-chevron" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></div>
+        <div class="faq-a"><div class="faq-a-inner">We are headquartered in Abuja and operate across all 36 states. We have delivered projects in Lagos, Enugu, Kano, Port Harcourt, Kaduna, and many other locations.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section style="background:linear-gradient(135deg,#001f40,#004488);padding:4rem 0">
+  <div class="container" style="text-align:center">
+    <h2 style="color:#fff;font-size:clamp(20px,3vw,28px);font-weight:700;margin-bottom:.75rem" data-aos="fade-up">Ready to get started?</h2>
+    <p style="color:rgba(255,255,255,.65);font-size:15px;margin-bottom:2rem;max-width:520px;margin-left:auto;margin-right:auto" data-aos="fade-up" data-aos-delay="80">Tell us about your project and we'll provide a detailed quote within 48 hours.</p>
+    <a href="contact.html" class="btn btn-primary" data-aos="fade-up" data-aos-delay="160">Request a Quote →</a>
+  </div>
+</section>
+<!-- ===== SHARED FOOTER (paste into every page) ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-mark"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+          UNLOCKS ENERGY GROUP
+        </a>
+        <p>Delivering construction, electrical engineering, and renewable energy excellence across Nigeria and West Africa.</p>
+        <div class="social-row">
+          <a href="#" class="social-btn" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" class="social-btn" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="rgba(255,255,255,.55)" stroke="none"/></svg></a>
+          <a href="#" class="social-btn" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" class="social-btn" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="#" class="social-btn" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#001324"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="sustainability.html">Sustainability</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Building construction</a></li>
+          <li><a href="services.html">Electrical engineering</a></li>
+          <li><a href="services.html">Solar installation</a></li>
+          <li><a href="services.html">Renewable energy</a></li>
+          <li><a href="services.html">Facility maintenance</a></li>
+          <li><a href="services.html">Energy consulting</a></li>
+          <li><a href="services.html">Power systems</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <div class="newsletter-form">
+          <p>Get monthly insights on energy, construction, and sustainability in Nigeria.</p>
+          <div class="newsletter-row">
+            <input type="email" placeholder="Your email address">
+            <button type="button">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 UNLOCKS ENERGY GROUP. All Rights Reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<a id="wa-btn" href="https://wa.me/2348020000001?text=Hello%20UNLOCKS%20ENERGY%20GROUP" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+</a>
+<button id="btt" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <svg viewBox="0 0 24 24"><path d="M7 14l5-5 5 5z"/></svg>
+</button>
+
+<script src="shared.js"></script>
+<script>
+// mark active nav link
+document.querySelectorAll('.nav-links a, .mob-menu a').forEach(a=>{
+  if(a.getAttribute('href')=='services.html') a.classList.add('active');
+});
+
+const cats = {
+  construction: document.getElementById('cat-construction'),
+  electrical: document.getElementById('cat-electrical'),
+  solar: document.getElementById('cat-solar'),
+  consulting: document.getElementById('cat-consulting'),
+};
+document.querySelectorAll('.svc-tab').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.svc-tab').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    Object.values(cats).forEach(c => c.style.display = 'none');
+    const target = cats[btn.dataset.cat];
+    if (target) target.style.display = 'grid';
+  });
+});
+
+</script>
+</body>
+</html>

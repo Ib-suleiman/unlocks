@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Join the UNLOCKS ENERGY GROUP team — current job openings in construction, electrical engineering, solar energy, and consulting across Nigeria.">
+<meta property="og:title" content="Careers | UNLOCKS ENERGY GROUP">
+<meta property="og:description" content="Join the UNLOCKS ENERGY GROUP team — current job openings in construction, electrical engineering, solar energy, and consulting across Nigeria.">
+<meta name="theme-color" content="#003366">
+<title>Careers | UNLOCKS ENERGY GROUP</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+
+.careers-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:3rem;align-items:start}
+.job-card{background:var(--white);border:1px solid var(--gray-mid);border-radius:var(--r);padding:1.5rem;transition:all var(--t);margin-bottom:12px}
+.job-card:hover{border-color:var(--orange);box-shadow:var(--shadow)}
+.job-top{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;margin-bottom:.75rem}
+.job-icon svg{width:28px;height:28px;fill:var(--blue)}
+.job-title{font-size:15px;font-weight:700;color:var(--blue);margin-bottom:3px}
+.job-dept{font-size:12px;color:var(--muted)}
+.job-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:.5rem}
+.job-tag{font-size:11px;background:rgba(0,51,102,.07);color:var(--blue);padding:3px 10px;border-radius:4px;font-weight:600}
+.job-desc{font-size:13.5px;color:var(--muted);line-height:1.65;margin-top:.75rem}
+.job-apply{display:inline-flex;align-items:center;gap:5px;margin-top:.75rem;color:var(--orange);font-size:13px;font-weight:600}
+.benefits-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:1.5rem}
+.benefit{display:flex;align-items:center;gap:8px;font-size:13.5px}
+.b-dot{width:8px;height:8px;border-radius:50%;background:var(--orange);flex-shrink:0}
+.culture-box{background:var(--gray);border-radius:var(--r);padding:1.5rem;margin-top:1.5rem}
+.culture-box h4{font-size:15px;font-weight:600;color:var(--blue);margin-bottom:.6rem}
+.culture-box p{font-size:14px;color:var(--muted);line-height:1.7}
+@media(max-width:900px){.careers-grid{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body>
+<!-- ===== SHARED NAV (paste into every page) ===== -->
+<nav id="nav" aria-label="Main navigation">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-mark">
+          <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        </div>
+        UNLOCKS ENERGY GROUP
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="sustainability.html">Sustainability</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="nav-cta">Request a Quote</a>
+      <button class="ham" id="ham" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="mob-menu" id="mobMenu">
+  <button class="mob-close" id="mobClose">&times;</button>
+  <a href="index.html" onclick="closeMob()">Home</a>
+  <a href="about.html" onclick="closeMob()">About</a>
+  <a href="services.html" onclick="closeMob()">Services</a>
+  <a href="projects.html" onclick="closeMob()">Projects</a>
+  <a href="sustainability.html" onclick="closeMob()">Sustainability</a>
+  <a href="careers.html" onclick="closeMob()">Careers</a>
+  <a href="blog.html" onclick="closeMob()">Blog</a>
+  <a href="contact.html" onclick="closeMob()">Contact</a>
+  <a href="contact.html" class="btn btn-primary" onclick="closeMob()">Request a Quote</a>
+</div>
+
+
+<section class="page-hero">
+  <div class="page-hero-pattern"></div>
+  <div class="page-hero-glow"></div>
+  <div class="container page-hero-content">
+    <div class="page-hero-tag">Join Our Team</div>
+    <h1>Build the future of<br><span>energy and construction</span> with us</h1>
+    <p>UNLOCKS ENERGY GROUP is always looking for talented engineers, builders, and innovators ready to make a real impact.</p>
+    <a href="#openings" class="btn btn-primary">View Open Roles</a>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>›</span>
+      <span class="current">Careers</span>
+    </div>
+  </div>
+</section>
+<section class="sec" id="openings">
+  <div class="container">
+    <div class="careers-grid">
+      <div>
+        <div class="sec-tag" data-aos="fade-up">Open positions</div>
+        <h2 class="sec-title" data-aos="fade-up" data-aos-delay="50">Current openings</h2>
+        <p class="sec-sub" data-aos="fade-up" data-aos-delay="100">We are hiring across all divisions. Click any role to apply.</p>
+
+        <div class="job-card" data-aos="fade-up">
+          <div class="job-top"><div><div class="job-title">Solar Systems Engineer</div><div class="job-dept">Renewable Energy Division — Abuja</div></div><svg viewBox="0 0 24 24" width="28" height="28"><path fill="var(--blue)" d="M6.76 4.84l-1.8-1.79-1.41 1.41 1.79 1.79zM4 10.5H1v2h3zM13 .55h-2V3.5h2zM20.45 4.46l-1.41-1.41-1.79 1.79 1.41 1.41zM12 5.5c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6z"/></svg></div>
+          <div class="job-tags"><span class="job-tag">Full-time</span><span class="job-tag">Senior</span><span class="job-tag">₦600k–₦900k/month</span></div>
+          <p class="job-desc">Design, install, and commission solar PV systems from 5kW to 1MW+. COREN registration preferred. 5+ years solar experience required.</p>
+          <a href="contact.html" class="job-apply">Apply now →</a>
+        </div>
+
+        <div class="job-card" data-aos="fade-up" data-aos-delay="60">
+          <div class="job-top"><div><div class="job-title">Electrical Project Manager</div><div class="job-dept">Electrical Engineering Division — Lagos</div></div><svg viewBox="0 0 24 24" width="28" height="28"><path fill="var(--blue)" d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+          <div class="job-tags"><span class="job-tag">Full-time</span><span class="job-tag">Senior</span><span class="job-tag">₦700k–₦1M/month</span></div>
+          <p class="job-desc">Lead multi-million naira electrical projects from design through commissioning. PMP and COREN certification required. 7+ years experience.</p>
+          <a href="contact.html" class="job-apply">Apply now →</a>
+        </div>
+
+        <div class="job-card" data-aos="fade-up" data-aos-delay="120">
+          <div class="job-top"><div><div class="job-title">Site Engineer (Construction)</div><div class="job-dept">Construction Division — Multiple Sites</div></div><svg viewBox="0 0 24 24" width="28" height="28"><path fill="var(--blue)" d="M12 7V3H2v18h20V7H12z"/></svg></div>
+          <div class="job-tags"><span class="job-tag">Full-time</span><span class="job-tag">Mid-level</span><span class="job-tag">₦300k–₦500k/month</span></div>
+          <p class="job-desc">Supervise construction activities, manage subcontractors, and ensure quality and HSE compliance on active construction sites across Nigeria.</p>
+          <a href="contact.html" class="job-apply">Apply now →</a>
+        </div>
+
+        <div class="job-card" data-aos="fade-up" data-aos-delay="180">
+          <div class="job-top"><div><div class="job-title">Energy Consultant</div><div class="job-dept">Consulting Division — Abuja</div></div><svg viewBox="0 0 24 24" width="28" height="28"><path fill="var(--blue)" d="M19.43 12.98c.04-.32.07-.64.07-.98s-.03-.66-.07-.98l2.11-1.65c.19-.15.24-.42.12-.64l-2-3.46c-.12-.22-.39-.3-.61-.22l-2.49 1c-.52-.4-1.08-.73-1.69-.98l-.38-2.65C14.46 2.18 14.25 2 14 2h-4c-.25 0-.46.18-.49.42l-.38 2.65c-.61.25-1.17.59-1.69.98l-2.49-1c-.23-.09-.49 0-.61.22l-2 3.46c-.13.22-.07.49.12.64l2.11 1.65c-.04.32-.07.65-.07.98s.03.66.07.98l-2.11 1.65c-.19.15-.24.42-.12.64l2 3.46c.12.22.39.3.61.22l2.49-1c.52.4 1.08.73 1.69.98l.38 2.65c.03.24.24.42.49.42h4c.25 0 .46-.18.49-.42l.38-2.65c.61-.25 1.17-.59 1.69-.98l2.49 1c.23.09.49 0 .61-.22l2-3.46c.12-.22.07-.49-.12-.64l-2.11-1.65zM12 15.5c-1.93 0-3.5-1.57-3.5-3.5s1.57-3.5 3.5-3.5 3.5 1.57 3.5 3.5-1.57 3.5-3.5 3.5z"/></svg></div>
+          <div class="job-tags"><span class="job-tag">Full-time</span><span class="job-tag">Entry–Mid</span><span class="job-tag">₦200k–₦380k/month</span></div>
+          <p class="job-desc">Conduct energy audits, prepare feasibility reports, and advise clients on renewable energy and efficiency strategies. B.Eng. in Electrical or Mechanical Engineering required.</p>
+          <a href="contact.html" class="job-apply">Apply now →</a>
+        </div>
+
+        <div class="job-card" data-aos="fade-up">
+          <div class="job-top"><div><div class="job-title">Engineering Internship Programme (SIWES/IT)</div><div class="job-dept">All Divisions — Nationwide</div></div><svg viewBox="0 0 24 24" width="28" height="28"><path fill="var(--blue)" d="M12 3L1 9l4 2.18V17h2v-4.5L12 15l8.18-4.36L22 9L12 3zm6 8.24V17c0 1.1-2.69 3-6 3s-6-1.9-6-3v-5.76L12 13l6-1.76z"/></svg></div>
+          <div class="job-tags"><span class="job-tag">Internship</span><span class="job-tag">6 months</span><span class="job-tag">Stipend provided</span></div>
+          <p class="job-desc">We welcome engineering students for industrial training placements across construction, electrical, and renewable energy divisions. Applications open year-round.</p>
+          <a href="contact.html" class="job-apply">Apply now →</a>
+        </div>
+      </div>
+
+      <div data-aos="fade-left">
+        <div class="sec-tag">Why join us</div>
+        <h3 style="font-size:18px;font-weight:700;color:var(--blue);margin-bottom:1.25rem">Employee benefits</h3>
+        <div class="benefits-grid">
+          <div class="benefit"><span class="b-dot"></span>Competitive salary</div>
+          <div class="benefit"><span class="b-dot"></span>Health insurance</div>
+          <div class="benefit"><span class="b-dot"></span>Pension / RSA</div>
+          <div class="benefit"><span class="b-dot"></span>Annual performance bonus</div>
+          <div class="benefit"><span class="b-dot"></span>Training &amp; certification budget</div>
+          <div class="benefit"><span class="b-dot"></span>Clear career progression</div>
+          <div class="benefit"><span class="b-dot"></span>PPE &amp; safety gear</div>
+          <div class="benefit"><span class="b-dot"></span>Team retreats</div>
+          <div class="benefit"><span class="b-dot"></span>HSE training</div>
+          <div class="benefit"><span class="b-dot"></span>Leave allowance</div>
+        </div>
+        <div class="culture-box">
+          <h4>Our culture</h4>
+          <p>At UNLOCKS ENERGY GROUP, we believe great infrastructure starts with great people. We foster a culture of continuous learning, psychological safety, and shared purpose — where every team member can do the best work of their career without fear of failure.</p>
+        </div>
+        <div class="culture-box" style="margin-top:12px">
+          <h4>How to apply</h4>
+          <p>Send your CV and a brief cover letter to <strong style="color:var(--blue)">careers@unlocksenergy.com</strong> with the role title in the subject line. Shortlisted candidates will be contacted within 5 working days.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:linear-gradient(135deg,#001f40,#004488);padding:4rem 0">
+  <div class="container" style="text-align:center">
+    <h2 style="color:#fff;font-size:clamp(20px,3vw,28px);font-weight:700;margin-bottom:.75rem" data-aos="fade-up">Don't see your role?</h2>
+    <p style="color:rgba(255,255,255,.65);font-size:15px;margin-bottom:2rem;max-width:520px;margin-left:auto;margin-right:auto" data-aos="fade-up" data-aos-delay="80">Send a speculative application to careers@unlocksenergy.com — we are always interested in exceptional talent.</p>
+    <a href="contact.html" class="btn btn-primary" data-aos="fade-up" data-aos-delay="160">Send Your CV →</a>
+  </div>
+</section>
+<!-- ===== SHARED FOOTER (paste into every page) ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-mark"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+          UNLOCKS ENERGY GROUP
+        </a>
+        <p>Delivering construction, electrical engineering, and renewable energy excellence across Nigeria and West Africa.</p>
+        <div class="social-row">
+          <a href="#" class="social-btn" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" class="social-btn" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="rgba(255,255,255,.55)" stroke="none"/></svg></a>
+          <a href="#" class="social-btn" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" class="social-btn" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="#" class="social-btn" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#001324"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="sustainability.html">Sustainability</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Building construction</a></li>
+          <li><a href="services.html">Electrical engineering</a></li>
+          <li><a href="services.html">Solar installation</a></li>
+          <li><a href="services.html">Renewable energy</a></li>
+          <li><a href="services.html">Facility maintenance</a></li>
+          <li><a href="services.html">Energy consulting</a></li>
+          <li><a href="services.html">Power systems</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <div class="newsletter-form">
+          <p>Get monthly insights on energy, construction, and sustainability in Nigeria.</p>
+          <div class="newsletter-row">
+            <input type="email" placeholder="Your email address">
+            <button type="button">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 UNLOCKS ENERGY GROUP. All Rights Reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<a id="wa-btn" href="https://wa.me/2348020000001?text=Hello%20UNLOCKS%20ENERGY%20GROUP" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+</a>
+<button id="btt" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <svg viewBox="0 0 24 24"><path d="M7 14l5-5 5 5z"/></svg>
+</button>
+
+<script src="shared.js"></script>
+<script>
+// mark active nav link
+document.querySelectorAll('.nav-links a, .mob-menu a').forEach(a=>{
+  if(a.getAttribute('href')=='careers.html') a.classList.add('active');
+});
+
+</script>
+</body>
+</html>

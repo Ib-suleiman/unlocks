@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Request a free project quote from UNLOCKS ENERGY GROUP for construction, electrical engineering, solar installation, or energy consulting services.">
+<meta property="og:title" content="Request a Quote | UNLOCKS ENERGY GROUP">
+<meta property="og:description" content="Request a free project quote from UNLOCKS ENERGY GROUP for construction, electrical engineering, solar installation, or energy consulting services.">
+<meta name="theme-color" content="#003366">
+<title>Request a Quote | UNLOCKS ENERGY GROUP</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+
+.quote-layout{display:grid;grid-template-columns:1fr 1.6fr;gap:3rem;align-items:start}
+.quote-sidebar h3{font-size:17px;font-weight:700;color:var(--blue);margin-bottom:1.25rem}
+.quote-why{background:var(--gray);border-radius:var(--r);padding:1.5rem;margin-bottom:1.25rem}
+.quote-why h4{font-size:14px;font-weight:700;color:var(--blue);margin-bottom:.75rem}
+.quote-why-item{display:flex;align-items:flex-start;gap:10px;margin-bottom:.75rem}
+.qw-dot{width:8px;height:8px;border-radius:50%;background:var(--orange);flex-shrink:0;margin-top:6px}
+.quote-why-item p{font-size:13.5px;color:var(--muted);line-height:1.6}
+.quote-process{margin-top:1.5rem}
+.quote-process h4{font-size:14px;font-weight:700;color:var(--blue);margin-bottom:1rem}
+.qp-step{display:flex;gap:12px;align-items:flex-start;margin-bottom:1rem}
+.qp-num{width:28px;height:28px;border-radius:50%;background:var(--orange);color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.qp-step h5{font-size:13.5px;font-weight:600;color:var(--blue);margin-bottom:2px}
+.qp-step p{font-size:12.5px;color:var(--muted);line-height:1.6}
+.quote-form-card{background:var(--white);border:1px solid var(--gray-mid);border-radius:var(--rl);padding:2.5rem;box-shadow:var(--shadow)}
+.quote-form-card h3{font-size:20px;font-weight:700;color:var(--blue);margin-bottom:.4rem}
+.quote-form-card .form-subtitle{font-size:14px;color:var(--muted);margin-bottom:2rem}
+.form-section-title{font-size:13px;font-weight:700;color:var(--orange);text-transform:uppercase;letter-spacing:1.5px;margin:1.5rem 0 .75rem;padding-top:1.5rem;border-top:1px solid var(--gray-mid)}
+.form-section-title:first-of-type{margin-top:0;padding-top:0;border-top:none}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:0}
+.form-grp{margin-bottom:14px}
+.form-grp label{display:block;font-size:13px;font-weight:600;color:var(--dark);margin-bottom:5px}
+.form-grp input,.form-grp select,.form-grp textarea{width:100%;padding:11px 14px;border:1.5px solid var(--gray-mid);border-radius:var(--rs);font-size:14px;color:var(--dark);background:var(--gray);transition:border-color var(--t);outline:none}
+.form-grp input:focus,.form-grp select:focus,.form-grp textarea:focus{border-color:var(--blue);background:#fff}
+.form-grp textarea{resize:vertical;min-height:100px}
+.checkbox-group{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.checkbox-item{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--dark);cursor:pointer}
+.checkbox-item input[type=checkbox]{width:16px;height:16px;accent-color:var(--blue);cursor:pointer}
+.submit-btn{width:100%;background:var(--orange);color:#fff;border:none;padding:15px;border-radius:var(--rs);font-size:16px;font-weight:700;cursor:pointer;transition:all var(--t);margin-top:1.25rem}
+.submit-btn:hover{background:var(--orange-light);transform:translateY(-1px);box-shadow:0 8px 24px rgba(255,153,0,.35)}
+.success-msg{display:none;text-align:center;padding:3rem 2rem}
+.success-msg svg{width:60px;height:60px;fill:#16a34a;margin:0 auto 1rem}
+.success-msg h3{font-size:20px;font-weight:700;color:var(--blue);margin-bottom:.5rem}
+.success-msg p{font-size:14px;color:var(--muted)}
+@media(max-width:900px){.quote-layout{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}.checkbox-group{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body>
+<!-- ===== SHARED NAV (paste into every page) ===== -->
+<nav id="nav" aria-label="Main navigation">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-mark">
+          <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        </div>
+        UNLOCKS ENERGY GROUP
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="sustainability.html">Sustainability</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="nav-cta">Request a Quote</a>
+      <button class="ham" id="ham" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="mob-menu" id="mobMenu">
+  <button class="mob-close" id="mobClose">&times;</button>
+  <a href="index.html" onclick="closeMob()">Home</a>
+  <a href="about.html" onclick="closeMob()">About</a>
+  <a href="services.html" onclick="closeMob()">Services</a>
+  <a href="projects.html" onclick="closeMob()">Projects</a>
+  <a href="sustainability.html" onclick="closeMob()">Sustainability</a>
+  <a href="careers.html" onclick="closeMob()">Careers</a>
+  <a href="blog.html" onclick="closeMob()">Blog</a>
+  <a href="contact.html" onclick="closeMob()">Contact</a>
+  <a href="contact.html" class="btn btn-primary" onclick="closeMob()">Request a Quote</a>
+</div>
+
+
+<section class="page-hero">
+  <div class="page-hero-pattern"></div>
+  <div class="page-hero-glow"></div>
+  <div class="container page-hero-content">
+    <div class="page-hero-tag">Request a Quote</div>
+    <h1>Get a <span>free, detailed quote</span><br>for your project</h1>
+    <p>Fill in the form below and our team will prepare a comprehensive proposal tailored to your project requirements — at no cost.</p>
+    
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>›</span>
+      <span class="current">Request a Quote</span>
+    </div>
+  </div>
+</section>
+<section class="sec">
+  <div class="container">
+    <div class="quote-layout">
+
+      <!-- Sidebar -->
+      <div data-aos="fade-right">
+        <h3>Why request a quote?</h3>
+        <div class="quote-why">
+          <h4>What you get — free of charge</h4>
+          <div class="quote-why-item"><span class="qw-dot"></span><p>A detailed written proposal covering scope, timeline, and full cost breakdown</p></div>
+          <div class="quote-why-item"><span class="qw-dot"></span><p>A free site visit and assessment by a qualified UNLOCKS engineer</p></div>
+          <div class="quote-why-item"><span class="qw-dot"></span><p>Multiple solution options with pros, cons, and ROI calculations</p></div>
+          <div class="quote-why-item"><span class="qw-dot"></span><p>No obligation — you are free to compare our proposal with others</p></div>
+          <div class="quote-why-item"><span class="qw-dot"></span><p>Response within 24–48 business hours</p></div>
+        </div>
+
+        <div class="quote-process">
+          <h4>What happens next?</h4>
+          <div class="qp-step"><div class="qp-num">1</div><div><h5>We review your submission</h5><p>Our team reads your requirements carefully and assigns the right specialist to your enquiry.</p></div></div>
+          <div class="qp-step"><div class="qp-num">2</div><div><h5>We contact you within 24 hours</h5><p>A project manager calls or emails to discuss your requirements in more detail and schedule a site visit.</p></div></div>
+          <div class="qp-step"><div class="qp-num">3</div><div><h5>Site assessment (if needed)</h5><p>We visit your site to take measurements, conduct a feasibility check, and gather all necessary data.</p></div></div>
+          <div class="qp-step"><div class="qp-num">4</div><div><h5>We deliver your proposal</h5><p>A comprehensive written proposal with itemised costs, timeline, and technical specifications — within 48 hours of the site visit.</p></div></div>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div data-aos="fade-left">
+        <div class="quote-form-card">
+          <h3>Project quote request</h3>
+          <p class="form-subtitle">All fields marked * are required. Your information is kept strictly confidential.</p>
+          <form id="contactForm" novalidate onsubmit="handleSubmit(event)">
+
+            <div class="form-section-title">Your details</div>
+            <div class="form-row">
+              <div class="form-grp"><label>Full name *</label><input type="text" placeholder="Your full name" required></div>
+              <div class="form-grp"><label>Job title</label><input type="text" placeholder="e.g. MD, CEO, Project Manager"></div>
+            </div>
+            <div class="form-row">
+              <div class="form-grp"><label>Company / Organisation *</label><input type="text" placeholder="Your organisation name" required></div>
+              <div class="form-grp"><label>Phone number *</label><input type="tel" placeholder="+234 800 000 0000" required></div>
+            </div>
+            <div class="form-grp"><label>Email address *</label><input type="email" placeholder="your@email.com" required></div>
+
+            <div class="form-section-title">Project details</div>
+            <div class="form-grp"><label>Service(s) required *</label>
+              <div class="checkbox-group">
+                <label class="checkbox-item"><input type="checkbox"> Building Construction</label>
+                <label class="checkbox-item"><input type="checkbox"> Electrical Installation</label>
+                <label class="checkbox-item"><input type="checkbox"> Solar Panel Installation</label>
+                <label class="checkbox-item"><input type="checkbox"> Hybrid Solar System</label>
+                <label class="checkbox-item"><input type="checkbox"> Battery Storage</label>
+                <label class="checkbox-item"><input type="checkbox"> Power Distribution</label>
+                <label class="checkbox-item"><input type="checkbox"> Renovation &amp; Remodeling</label>
+                <label class="checkbox-item"><input type="checkbox"> Facility Maintenance</label>
+                <label class="checkbox-item"><input type="checkbox"> Infrastructure Development</label>
+                <label class="checkbox-item"><input type="checkbox"> Energy Consulting</label>
+                <label class="checkbox-item"><input type="checkbox"> Off-Grid Solution</label>
+                <label class="checkbox-item"><input type="checkbox"> Other</label>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-grp"><label>Project location *</label><input type="text" placeholder="City / State, Nigeria" required></div>
+              <div class="form-grp"><label>Estimated budget range</label>
+                <select>
+                  <option value="">Select a range</option>
+                  <option>Under ₦5 million</option>
+                  <option>₦5M – ₦20M</option>
+                  <option>₦20M – ₦100M</option>
+                  <option>₦100M – ₦500M</option>
+                  <option>Above ₦500M</option>
+                  <option>To be determined</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-grp"><label>Preferred start date</label><input type="date"></div>
+              <div class="form-grp"><label>Project completion deadline</label><input type="date"></div>
+            </div>
+            <div class="form-grp"><label>Project description *</label>
+              <textarea placeholder="Describe your project in detail — what you need, the size/scale, location specifics, any existing infrastructure, and any particular challenges or requirements..." required></textarea>
+            </div>
+            <div class="form-grp"><label>How did you hear about us?</label>
+              <select>
+                <option value="">Select an option</option>
+                <option>Google search</option>
+                <option>Social media</option>
+                <option>Referral from a colleague</option>
+                <option>Previous client</option>
+                <option>Advertisement</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <button type="submit" class="submit-btn" id="submitBtn">Submit quote request →</button>
+            <div class="success-msg" id="successMsg">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+              <h3>Quote request submitted!</h3>
+              <p>Thank you. A member of our project team will contact you within 24 hours to discuss your requirements and arrange a free site assessment.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:linear-gradient(135deg,#001f40,#004488);padding:4rem 0">
+  <div class="container" style="text-align:center">
+    <h2 style="color:#fff;font-size:clamp(20px,3vw,28px);font-weight:700;margin-bottom:.75rem" data-aos="fade-up">Prefer to speak with us directly?</h2>
+    <p style="color:rgba(255,255,255,.65);font-size:15px;margin-bottom:2rem;max-width:520px;margin-left:auto;margin-right:auto" data-aos="fade-up" data-aos-delay="80">Call +234 802 000 0001 or WhatsApp us now. We're available Monday – Friday, 8AM – 6PM.</p>
+    <a href="https://wa.me/2348020000001" class="btn btn-primary" data-aos="fade-up" data-aos-delay="160">WhatsApp Us Now →</a>
+  </div>
+</section>
+<!-- ===== SHARED FOOTER (paste into every page) ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-mark"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+          UNLOCKS ENERGY GROUP
+        </a>
+        <p>Delivering construction, electrical engineering, and renewable energy excellence across Nigeria and West Africa.</p>
+        <div class="social-row">
+          <a href="#" class="social-btn" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" class="social-btn" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="rgba(255,255,255,.55)" stroke="none"/></svg></a>
+          <a href="#" class="social-btn" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" class="social-btn" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="#" class="social-btn" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#001324"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="sustainability.html">Sustainability</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Building construction</a></li>
+          <li><a href="services.html">Electrical engineering</a></li>
+          <li><a href="services.html">Solar installation</a></li>
+          <li><a href="services.html">Renewable energy</a></li>
+          <li><a href="services.html">Facility maintenance</a></li>
+          <li><a href="services.html">Energy consulting</a></li>
+          <li><a href="services.html">Power systems</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <div class="newsletter-form">
+          <p>Get monthly insights on energy, construction, and sustainability in Nigeria.</p>
+          <div class="newsletter-row">
+            <input type="email" placeholder="Your email address">
+            <button type="button">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 UNLOCKS ENERGY GROUP. All Rights Reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<a id="wa-btn" href="https://wa.me/2348020000001?text=Hello%20UNLOCKS%20ENERGY%20GROUP" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+</a>
+<button id="btt" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <svg viewBox="0 0 24 24"><path d="M7 14l5-5 5 5z"/></svg>
+</button>
+
+<script src="shared.js"></script>
+<script>
+// mark active nav link
+document.querySelectorAll('.nav-links a, .mob-menu a').forEach(a=>{
+  if(a.getAttribute('href')=='contact.html') a.classList.add('active');
+});
+
+</script>
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore UNLOCKS ENERGY GROUP's portfolio of construction, electrical engineering, and solar projects across Nigeria.">
+<meta property="og:title" content="Projects | UNLOCKS ENERGY GROUP">
+<meta property="og:description" content="Explore UNLOCKS ENERGY GROUP's portfolio of construction, electrical engineering, and solar projects across Nigeria.">
+<meta name="theme-color" content="#003366">
+<title>Projects | UNLOCKS ENERGY GROUP</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+
+.proj-filter{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:2rem}
+.filter-btn{padding:7px 18px;border-radius:50px;border:1.5px solid var(--gray-mid);background:var(--white);color:var(--muted);font-size:13px;cursor:pointer;transition:all var(--t)}
+.filter-btn.active{background:var(--blue);color:#fff;border-color:var(--blue)}
+.filter-btn:hover:not(.active){border-color:var(--blue);color:var(--blue)}
+.proj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.proj-card{background:var(--white);border:1px solid var(--gray-mid);border-radius:var(--r);overflow:hidden;transition:all var(--t)}
+.proj-card:hover{box-shadow:var(--shadow-h);transform:translateY(-3px)}
+.proj-thumb{height:190px;display:flex;align-items:center;justify-content:center;font-size:60px;position:relative}
+.proj-badge{position:absolute;top:12px;left:12px;background:var(--orange);color:#fff;font-size:11px;font-weight:700;padding:3px 10px;border-radius:50px}
+.proj-status{position:absolute;top:12px;right:12px;background:rgba(22,163,74,.9);color:#fff;font-size:11px;font-weight:600;padding:3px 10px;border-radius:50px}
+.proj-body{padding:1.5rem}
+.proj-body h3{font-size:16px;font-weight:700;color:var(--blue);margin-bottom:.5rem}
+.proj-meta{display:flex;gap:1rem;margin-bottom:.75rem;flex-wrap:wrap}
+.proj-meta span{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:4px}
+.proj-meta svg{width:13px;height:13px;fill:var(--muted)}
+.proj-body p{font-size:13.5px;color:var(--muted);line-height:1.6}
+.proj-value{display:inline-block;margin-top:.75rem;background:rgba(0,51,102,.07);color:var(--blue);font-size:12px;font-weight:600;padding:4px 12px;border-radius:50px}
+
+</style>
+</head>
+<body>
+<!-- ===== SHARED NAV (paste into every page) ===== -->
+<nav id="nav" aria-label="Main navigation">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-mark">
+          <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        </div>
+        UNLOCKS ENERGY GROUP
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="sustainability.html">Sustainability</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="nav-cta">Request a Quote</a>
+      <button class="ham" id="ham" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="mob-menu" id="mobMenu">
+  <button class="mob-close" id="mobClose">&times;</button>
+  <a href="index.html" onclick="closeMob()">Home</a>
+  <a href="about.html" onclick="closeMob()">About</a>
+  <a href="services.html" onclick="closeMob()">Services</a>
+  <a href="projects.html" onclick="closeMob()">Projects</a>
+  <a href="sustainability.html" onclick="closeMob()">Sustainability</a>
+  <a href="careers.html" onclick="closeMob()">Careers</a>
+  <a href="blog.html" onclick="closeMob()">Blog</a>
+  <a href="contact.html" onclick="closeMob()">Contact</a>
+  <a href="contact.html" class="btn btn-primary" onclick="closeMob()">Request a Quote</a>
+</div>
+
+
+<section class="page-hero">
+  <div class="page-hero-pattern"></div>
+  <div class="page-hero-glow"></div>
+  <div class="container page-hero-content">
+    <div class="page-hero-tag">Our Projects</div>
+    <h1>Delivering excellence<br><span>across Nigeria</span></h1>
+    <p>A showcase of our most impactful construction, electrical, and solar projects from Abuja to Lagos and beyond.</p>
+    
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>›</span>
+      <span class="current">Projects</span>
+    </div>
+  </div>
+</section>
+<section class="sec">
+  <div class="container">
+    <div class="sec-tag" data-aos="fade-up">Portfolio</div>
+    <h2 class="sec-title" data-aos="fade-up" data-aos-delay="50">Featured projects</h2>
+    <p class="sec-sub" data-aos="fade-up" data-aos-delay="100">Filter by category to explore our work across all service lines.</p>
+    <div class="proj-filter" data-aos="fade-up" data-aos-delay="150">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="construction">Construction</button>
+      <button class="filter-btn" data-filter="electrical">Electrical</button>
+      <button class="filter-btn" data-filter="solar">Solar</button>
+    </div>
+    <div class="proj-grid">
+      <div class="proj-card" data-cat="construction"><div class="proj-thumb" style="background:#E3F2FD">🏢<span class="proj-badge">Construction</span><span class="proj-status">Completed</span></div><div class="proj-body"><h3>14-Storey Meridian Tower</h3><div class="proj-meta"><span><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Victoria Island, Lagos</span><span>Dec 2025</span></div><p>Full construction and MEP works for a premium commercial tower, delivered 3 weeks ahead of schedule.</p><span class="proj-value">Project value: ₦2.4B</span></div></div>
+      <div class="proj-card" data-cat="solar"><div class="proj-thumb" style="background:#FFF8E1">☀️<span class="proj-badge">Solar</span><span class="proj-status">Completed</span></div><div class="proj-body"><h3>500kW Industrial Solar Farm</h3><div class="proj-meta"><span><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg> Ota, Ogun State</span><span>Oct 2025</span></div><p>Ground-mounted solar farm with battery storage for a manufacturing facility — 70% energy cost reduction achieved.</p><span class="proj-value">Project value: ₦380M</span></div></div>
+      <div class="proj-card" data-cat="electrical"><div class="proj-thumb" style="background:#EDE7F6">⚡<span class="proj-badge">Electrical</span><span class="proj-status">Completed</span></div><div class="proj-body"><h3>Hospital Critical Power Upgrade</h3><div class="proj-meta"><span><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg> Enugu State</span><span>Aug 2025</span></div><p>Full HV substation replacement and UPS installation for a 200-bed hospital — zero downtime since commissioning.</p><span class="proj-value">Project value: ₦145M</span></div></div>
+      <div class="proj-card" data-cat="construction"><div class="proj-thumb" style="background:#E8F5E9">🏗️<span class="proj-badge">Construction</span><span class="proj-status">Completed</span></div><div class="proj-body"><h3>FCT Road &amp; Drainage Project</h3><div class="proj-meta"><span><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg> Abuja, FCT</span><span>Jun 2025</span></div><p>12km access road with box culverts and drainage channels serving a new residential estate in Abuja.</p><span class="proj-value">Project value: ₦520M</span></div></div>
+      <div class="proj-card" data-cat="solar"><div class="proj-thumb" style="background:#FFF4E0">🔋<span class="proj-badge">Solar</span><span class="proj-status">Completed</span></div><div class="proj-body"><h3>University Campus Microgrid</h3><div class="proj-meta"><span><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg> Zaria, Kaduna</span><span>Apr 2025</span></div><p>1.2MW solar microgrid with 500kWh battery storage powering an entire university campus 24/7.</p><span class="proj-value">Project value: ₦620M</span></div></div>
+      <div class="proj-card" data-cat="electrical"><div class="proj-thumb" style="background:#E1F5FE">🔌<span class="proj-badge">Electrical</span><span class="proj-status">Completed</span></div><div class="proj-body"><h3>Manufacturing Plant Electrification</h3><div class="proj-meta"><span><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg> Apapa, Lagos</span><span>Feb 2025</span></div><p>33kV substation, MCC panels, and full production-line electrification for a FMCG manufacturer.</p><span class="proj-value">Project value: ₦210M</span></div></div>
+      <div class="proj-card" data-cat="construction"><div class="proj-thumb" style="background:#FCE4EC">🏪<span class="proj-badge">Construction</span><span class="proj-status">Completed</span></div><div class="proj-body"><h3>Shopping Complex — Wuse II</h3><div class="proj-meta"><span><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg> Wuse II, Abuja</span><span>Nov 2024</span></div><p>Ground-up construction of a 3-storey retail and office complex with basement parking in Abuja's commercial hub.</p><span class="proj-value">Project value: ₦890M</span></div></div>
+      <div class="proj-card" data-cat="solar"><div class="proj-thumb" style="background:#E8F5E9">🌿<span class="proj-badge">Solar</span><span class="proj-status">Completed</span></div><div class="proj-body"><h3>Agricultural Solar Irrigation</h3><div class="proj-meta"><span><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg> Kano State</span><span>Sep 2024</span></div><p>Off-grid solar-powered irrigation system covering 500 hectares — eliminating diesel costs for a commercial farm.</p><span class="proj-value">Project value: ₦85M</span></div></div>
+      <div class="proj-card" data-cat="electrical"><div class="proj-thumb" style="background:#F3E5F5">🏥<span class="proj-badge">Electrical</span><span class="proj-status">Completed</span></div><div class="proj-body"><h3>Government Secretariat Upgrade</h3><div class="proj-meta"><span><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg> Ibadan, Oyo State</span><span>Jul 2024</span></div><p>Complete electrical infrastructure overhaul of a state government secretariat — new LV panels, wiring, and emergency power.</p><span class="proj-value">Project value: ₦175M</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec bg-gray" id="statsSection">
+  <div class="container">
+    <div class="sec-tag" data-aos="fade-up">Our impact</div>
+    <h2 class="sec-title" data-aos="fade-up" data-aos-delay="50">Numbers that speak</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px" data-aos="fade-up" data-aos-delay="100">
+      <div class="stat-card"><div class="stat-icon"><svg viewBox="0 0 24 24"><path d="M12 7V3H2v18h20V7H12z"/></svg></div><div class="stat-num"><span class="counter" data-target="500">0</span><span class="stat-suf">+</span></div><div class="stat-lbl">Projects completed</div></div>
+      <div class="stat-card"><div class="stat-icon"><svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg></div><div class="stat-num"><span class="counter" data-target="15">0</span><span class="stat-suf">+</span></div><div class="stat-lbl">Years experience</div></div>
+      <div class="stat-card"><div class="stat-icon"><svg viewBox="0 0 24 24"><path d="M6.76 4.84l-1.8-1.79-1.41 1.41 1.79 1.79zM4 10.5H1v2h3zM13 .55h-2V3.5h2zM20.45 4.46l-1.41-1.41-1.79 1.79 1.41 1.41zM17.24 19.16l1.79 1.8 1.41-1.41-1.8-1.79zM20 10.5v2h3v-2zM12 5.5c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6z"/></svg></div><div class="stat-num"><span class="counter" data-target="25" data-decimal="1">0</span><span class="stat-suf">MW</span></div><div class="stat-lbl">Solar installed</div></div>
+      <div class="stat-card"><div class="stat-icon"><svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg></div><div class="stat-num"><span class="counter" data-target="300">0</span><span class="stat-suf">+</span></div><div class="stat-lbl">Satisfied clients</div></div>
+      <div class="stat-card"><div class="stat-icon"><svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg></div><div class="stat-num"><span class="counter" data-target="120">0</span><span class="stat-suf">+</span></div><div class="stat-lbl">Team members</div></div>
+    </div>
+  </div>
+</section>
+<section style="background:linear-gradient(135deg,#001f40,#004488);padding:4rem 0">
+  <div class="container" style="text-align:center">
+    <h2 style="color:#fff;font-size:clamp(20px,3vw,28px);font-weight:700;margin-bottom:.75rem" data-aos="fade-up">Have a project in mind?</h2>
+    <p style="color:rgba(255,255,255,.65);font-size:15px;margin-bottom:2rem;max-width:520px;margin-left:auto;margin-right:auto" data-aos="fade-up" data-aos-delay="80">Share your requirements with our team and get a detailed proposal within 48 hours.</p>
+    <a href="contact.html" class="btn btn-primary" data-aos="fade-up" data-aos-delay="160">Start a Project →</a>
+  </div>
+</section>
+<!-- ===== SHARED FOOTER (paste into every page) ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-mark"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+          UNLOCKS ENERGY GROUP
+        </a>
+        <p>Delivering construction, electrical engineering, and renewable energy excellence across Nigeria and West Africa.</p>
+        <div class="social-row">
+          <a href="#" class="social-btn" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" class="social-btn" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="rgba(255,255,255,.55)" stroke="none"/></svg></a>
+          <a href="#" class="social-btn" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" class="social-btn" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="#" class="social-btn" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#001324"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="sustainability.html">Sustainability</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Building construction</a></li>
+          <li><a href="services.html">Electrical engineering</a></li>
+          <li><a href="services.html">Solar installation</a></li>
+          <li><a href="services.html">Renewable energy</a></li>
+          <li><a href="services.html">Facility maintenance</a></li>
+          <li><a href="services.html">Energy consulting</a></li>
+          <li><a href="services.html">Power systems</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <div class="newsletter-form">
+          <p>Get monthly insights on energy, construction, and sustainability in Nigeria.</p>
+          <div class="newsletter-row">
+            <input type="email" placeholder="Your email address">
+            <button type="button">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 UNLOCKS ENERGY GROUP. All Rights Reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<a id="wa-btn" href="https://wa.me/2348020000001?text=Hello%20UNLOCKS%20ENERGY%20GROUP" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+</a>
+<button id="btt" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <svg viewBox="0 0 24 24"><path d="M7 14l5-5 5 5z"/></svg>
+</button>
+
+<script src="shared.js"></script>
+<script>
+// mark active nav link
+document.querySelectorAll('.nav-links a, .mob-menu a').forEach(a=>{
+  if(a.getAttribute('href')=='projects.html') a.classList.add('active');
+});
+
+const allCards = document.querySelectorAll('.proj-card');
+document.querySelector('.proj-filter').addEventListener('click', e => {
+  const btn = e.target.closest('.filter-btn');
+  if (!btn) return;
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  const f = btn.dataset.filter;
+  allCards.forEach(c => { c.style.display = (f === 'all' || c.dataset.cat === f) ? '' : 'none'; });
+});
+
+</script>
+</body>
+</html>
